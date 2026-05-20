@@ -1,0 +1,123 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #f4f6f8;
+}
+
+/* AUTH */
+.auth_bg {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #6366f1, #06b6d4);
+}
+
+.auth_card {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  width: 300px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.auth_card input {
+  padding: 10px;
+}
+
+/* HEADER */
+.header {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 20px;
+  background: white;
+  border-radius: 10px;
+  margin: 10px;
+}
+
+/* BUTTONS */
+.btn {
+  padding: 10px 12px;
+  border: none;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: 0.2s;
+}
+
+.btn.primary {
+  background: #4f46e5;
+  color: white;
+}
+
+.btn.danger {
+  background: #ef4444;
+  color: white;
+  margin: 8px 12px;
+}
+
+.btn.small {
+  padding: 5px 10px;
+}
+
+.btn.active {
+  background: black;
+  color: white;
+}
+
+/* CARD */
+.card {
+  background: white;
+  margin: 15px;
+  padding: 15px;
+  border-radius: 10px;
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+/* FILTERS */
+.filters {
+  margin: 10px 25px 10px 25px;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  background: white;
+  padding: 12px;
+  border-radius: 12px;
+}
+
+/* TABLE */
+.table {
+  width: 95%;
+  margin: 15px auto;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.table th,
+.table td {
+  padding: 15px;
+  text-align: center;
+  border-bottom: 1px solid #eee;
+}
+
+.user_box{
+  padding: 15px;
+  text-align: center;
+  display: flex;
+  justify-content: space-between;
+}
+
+.user_box span{
+  padding: 15px;
+  text-align: center;
+}
+
+.auth_card{
+  padding: 15px;
+  text-align: center;
+}
